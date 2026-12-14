@@ -117,3 +117,4 @@ if __name__ == "__main__":
     demo_agentic_rag()
     demo_hitl_scenarios()
     print(f"\nУсі демонстрації завершено. Стан збережено у {DB_PATH}.")
+
