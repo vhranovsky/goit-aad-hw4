@@ -1,0 +1,33 @@
+PS D:\Education\GoIT\AI_ML\Autonomous Agent Design\goit-aad-hw4> (Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "d:\Education\GoIT\AI_ML\Autonomous Agent Design\goit-aad-hw4\.venv\Scripts\Activate.ps1")
+(.venv) PS D:\Education\GoIT\AI_ML\Autonomous Agent Design\goit-aad-hw4>  & 'd:\Education\GoIT\AI_ML\Autonomous Agent Design\goit-aad-hw4\.venv\Scripts\python.exe' 'c:\Users\viktorRDP\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher' '57092' '--' 'D:\Education\GoIT\AI_ML\Autonomous Agent Design\goit-aad-hw4\hitl.py' 
+
+================ 1. PERSISTENCE & THREADS ================
+[Запуск 1] Зупинено на кроці: 1 / 4
+[Відновлено з SQLite] step=1, results=1
+[Завершено після відновлення] completed=True, всього результатів=4
+[Незалежна сесія session-independent-002] state.values порожній: True
+
+================ 2. AGENTIC RAG VS TOOLS ================
+[RAG-запит] Результати кроків:
+  - Крок 1 (Використати search_knowledge для збору інформації про бенчмарки D1/D7 retention для казуальних puzzle-ігор у США.): search_knowledge: Бенчмарки Retentio
+  - Крок 2 (Застосувати get_cohort_retention для аналізу даних про утримання користувачів у нашій грі та порівняти з отриманими бенчмарками.): get_cohort_retention:
+  - Крок 3 (Використати calculate_unit_economics для розрахунку економіки нашої гри, щоб зрозуміти, як зміни в UA-бюджеті вплинуть на прибутковість.): calculate_uni
+[Calc-запит] Результати кроків:
+  - Крок 1 (Використати calculate_unit_economics для розрахунку ROAS D7, використовуючи дані про CPI та ARPU D7.): calculate_unit_economics: CPI: $2.00 | ARPU D7: $
+  - Крок 2 (Використати get_cohort_retention для отримання даних про утримання користувачів, необхідних для розрахунку LTV.): get_cohort_retention: Гра: marble_out 
+  - Крок 3 (На основі отриманих даних про утримання, розрахувати LTV, використовуючи формулу LTV = ARPU * середня тривалість життя користувача.): calculate_unit_eco
+  - Крок 4 (Для отримання додаткових бенчмарків та довідкових правил, скористатися search_knowledge.): search_knowledge: Управління бустерами в puzzle-іграх: безкош
+
+================ 3. HUMAN-IN-THE-LOOP (HITL) ================
+[HITL Approve] Зупинка на interrupt: [Interrupt(value={'action': 'adjust_ua_budget', 'args': {'campaign_id': 'UA_US_IOS_01', 'new_daily_budget_usd': 1500, 'reason': 'Збільшення бюджету через високий ROAS.'}, 'message': "Підтвердіть ризикову дію 'adjust_ua_budget' з параметрами: {'campaign_id': 'UA_US_IOS_01', 'new_daily_budget_usd': 1500, 'reason': 'Збільшення бюджету через високий ROAS.'}"}, id='a64c8a99832388ffd17a5f7876b68df6', response_schema=None)]
+[HITL Approve] Підсумок: Крок 10 (Після підтвердження можливості збільшення бюджету, використати adjust_ua_budget для підвищення денного бюджету кампанії до $1500.): adjust_ua_budget (APPROVED): [ВИКОНАНО] Бюджет кампанії UA_US_IOS_01 змінено на $1500.00/день. Причина: Збільшення бюджету через високий ROAS.
+[HITL Reject] Підсумок: Крок 24 (Розглянути можливість використання інших методів оцінки ефективності кампанії, якщо воронка не буде доступна. Наприклад, провести A/B тестування або аналіз конкурентів для отримання додаткових даних про ROAS.): search_knowledge: Критерії зупинки UA-кампанії: якщо прогнозований ROAS нижче 95% після 7 днів тестування та мінімум 500 інсталів, кампанію потрібно зупинити або змінити креативи.
+---
+Динамічна складність (DDA): після 3 поспіль поразок на одному рівні рекомендується непомітно активувати режим допомоги (більш сприятливий спавн елементів), що знижує відтік на 15-20%.
+---
+Soft Launch стратегія: перший етап тестує технічну стабільність і D1/D7 Retention у дешевих країнах (Філіппіни, Польща), другий етап перевіряє монетизацію та ROAS у Tier-1 (США, Канада, Велика Британія).
+[HITL Edit] Підсумок: Крок 4 (Після аналізу, застосувати adjust_ua_budget для збільшення бюджету кампанії до $1500, враховуючи отримані дані та рекомендації.): adjust_ua_budget (EDITED {'campaign_id': 'UA_US_IOS_01', 'new_daily_budget_usd': 800.0, 'reason': 'Скориговано оператором у межах правила +30%'}): [ВИКОНАНО] Бюджет кампанії UA_US_IOS_01 змінено на $800.00/день. Причина: Скориговано оператором у межах правила +30%
+
+Усі демонстрації завершено. Стан збережено у agent_state.db.
+(.venv) PS D:\Education\GoIT\AI_ML\Autonomous Agent Design\goit-aad-hw4> 
+(.venv) PS D:\Education\GoIT\AI_ML\Autonomous Agent Design\goit-aad-hw4> 
